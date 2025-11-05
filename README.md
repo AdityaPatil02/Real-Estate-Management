@@ -55,7 +55,7 @@ Admins can:
     Manage users and transactions           
            
 📧 Contact          
-    For any issues or feature requests, reach out at: manojtbmanu2@gmail.com          
+    For any issues or feature requests, reach out at: adityapatil0275@gmail.com          
           
 📜 License              
     This project is open-source under the MIT License.           
